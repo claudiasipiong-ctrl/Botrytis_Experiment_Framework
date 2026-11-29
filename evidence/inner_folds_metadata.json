@@ -1,0 +1,17 @@
+{
+  "semantic_fingerprint": "2a46be71c4726bec11ec3da1abb6c583c7be5a6eeb844df84ec320acf05ddbda",
+  "k": 3,
+  "seed": 67,
+  "split_hash": "617a3fc380835763c6f43f84e770df586d96d06aab7de9101a10c44b072ee64b",
+  "dataset_hash": "f9cc08785271eecb6566669e1eff7fc1dcb821b8a8a407592a6153fe248018ed",
+  "folds_hash": "205b26b3340dfb22b986b2ef43f55c57b523cd36452126b3a9a0dffe9472f523",
+  "det_sha256": "09673e12b43c234c977ff747bbea68e07902b826985a54673a5b3e8e49e9f10a",
+  "cls_sha256": "3b8d938781b16e1885a6a6d986a3bd979362fd9ddaf1f888f3496cd5c1601386",
+  "classification_stratification": "has_positive_signs",
+  "classification_extra_positive_bin": false,
+  "detection_balance": "fruit_count_bins",
+  "detection_count_bins": 3,
+  "created_at": "2026-10-30T16:14:10.480447+00:00",
+  "pc_id": "PC-01",
+  "schema_version": 4
+}

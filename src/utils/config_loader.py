@@ -233,7 +233,8 @@ def resolve_path(path: str | os.PathLike[str], base: Path | None = None) -> Path
     Se expande ``~``. No exige que exista.
     """
     raw_path = str(path)
-    if raw_path.startswith(("\\\\", "//")) or "://" in raw_path:
+    extended_local = (os.name == "nt" and re.match(r"^\\\\\?\\[a-zA-Z]:\\", raw_path))
+    if (raw_path.startswith(("\\\\", "//")) and not extended_local) or "://" in raw_path:
         raise ConfigError("Rutas remotas/UNC no permitidas; use una copia local transferida personalmente")
     p = Path(os.path.expanduser(str(path)))
     if p.is_absolute():

@@ -1,0 +1,33 @@
+{
+  "semantic_fingerprint": "2a46be71c4726bec11ec3da1abb6c583c7be5a6eeb844df84ec320acf05ddbda",
+  "seed": 67,
+  "stratify_by": "has_positive_signs",
+  "ratios": {
+    "train": 0.7,
+    "validation": 0.2,
+    "test": 0.1
+  },
+  "targets": {
+    "train": 227,
+    "validation": 65,
+    "test": 32
+  },
+  "counts": {
+    "train": 227,
+    "validation": 65,
+    "test": 32
+  },
+  "actual_fractions": {
+    "train": 0.7006172839506173,
+    "validation": 0.2006172839506173,
+    "test": 0.09876543209876543
+  },
+  "n_images": 324,
+  "split_hash": "617a3fc380835763c6f43f84e770df586d96d06aab7de9101a10c44b072ee64b",
+  "manifest_sha256": "11892ebd7994d3fddf4bd0b04e8871c2eadb61408103d11f5b080a6b1dc8a811",
+  "dataset_hash": "f9cc08785271eecb6566669e1eff7fc1dcb821b8a8a407592a6153fe248018ed",
+  "created_at": "2026-10-30T16:13:27.436978+00:00",
+  "pc_id": "PC-01",
+  "rounding": "mayor resto exacto; desempate train > validation > test",
+  "schema_version": 4
+}

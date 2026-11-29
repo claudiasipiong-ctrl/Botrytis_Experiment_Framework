@@ -1,0 +1,63 @@
+{
+  "n_labels_total": 325,
+  "n_labels_empty": 32,
+  "all_label_boxes_by_class": {
+    "0": 2054,
+    "1": 225,
+    "2": 275
+  },
+  "images_without_label": [],
+  "labels_without_image": [
+    "b1602e5f-IMG_6569"
+  ],
+  "pairing_valid_pairs_all_labels": 225,
+  "annotation_anomalies_all_labels": 0,
+  "n_suspicious_boxes_with_images": 225,
+  "semantic_fingerprint": "2a46be71c4726bec11ec3da1abb6c583c7be5a6eeb844df84ec320acf05ddbda",
+  "passed": true,
+  "n_errors": 0,
+  "n_warnings": 33,
+  "issues_by_code": {
+    "WARNING:no_annotations": 31,
+    "WARNING:orphan_label": 1,
+    "WARNING:near_duplicate": 1
+  },
+  "dataset_hash": "f9cc08785271eecb6566669e1eff7fc1dcb821b8a8a407592a6153fe248018ed",
+  "n_images": 324,
+  "n_images_expected": 324,
+  "n_fruit_boxes": 2054,
+  "n_sign_boxes": 275,
+  "images_with_exif_rotation": 0,
+  "n_near_duplicate_pairs": 1,
+  "class_ids": {
+    "fruit": [
+      0
+    ],
+    "sign": 2
+  },
+  "fruits_per_image": {
+    "count": 324.0,
+    "mean": 6.339506172839506,
+    "std": 4.735301299088648,
+    "min": 0.0,
+    "p25": 3.0,
+    "median": 6.0,
+    "p75": 8.25,
+    "max": 33.0
+  },
+  "signs_per_image": {
+    "count": 324.0,
+    "mean": 0.8487654320987654,
+    "std": 1.5635055339571629,
+    "min": 0.0,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 1.0,
+    "max": 8.0
+  },
+  "images_dir": "data/raw/images",
+  "labels_dir": "data/raw/labels",
+  "generated_at": "2026-10-30T17:47:23.136781+00:00",
+  "pc_id": "PC-02",
+  "schema_version": 4
+}

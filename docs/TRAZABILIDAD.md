@@ -21,6 +21,6 @@
 | Catalogo60items+aliases | configs/figure_catalog.json;src/utils/figures_all.py | test_catalog_states_traceability | all60 |
 | Dos figuras principales2paneles | src/utils/figures_all.py;detector_train.py | DEV renderer synthetic;QA_MANUAL_PENDIENTE | det_final_two_panel;cls_final_two_panel |
 | Grafos y stagefeatures | tools/inspect_model_graph.py;extract_stage_features.py | DEV syntax;QA_MANUAL_PENDIENTE | stage_features;cib_reference;mhsa_reference |
-| HTMLoffline y comandosPS5.1 | configs/workflow.json;docs/GUIA_EJECUCION_3PCs_ACTUALIZADA.md | DEV HTML links/render + PS parser | pipeline_horizontal |
+| HTMLoffline y comandosPS5.1 | scripts/Invoke-HybridSuite.ps1;docs/HIBRIDOS_A_F.md | DEV HTML links/render + PS parser | pipeline_horizontal |
 | QA personal sin aprobaciones automaticas | src/utils/manual_gates.py;tools/manual_gates.py | test_manual_gate_pending | checklist48gates |
-| ZIP CRC/rutas/hash/manifiesto | tools/make_zip.py;MANIFEST_ENTREGA_SHA256.json | DEV integridad paquete | catalog manifest |
+| ZIP CRC/rutas/hash/manifiesto | tools/publicacion.py;PUBLICATION_MANIFEST.json | DEV integridad paquete | catalog manifest |

@@ -28,4 +28,4 @@ scikit-learn==1.9.1          # fANOVA de Optuna (importancia de hiperparametros)
 ultralytics==8.4.170         # YOLOv8, YOLO26 y RT-DETR (RT-DETR-R50 con backbone ImageNet trasplantado; ver AUDIT_REPORT)
 timm==1.0.30                 # ViT-B/16 y Swin-Tiny (ResNet50 via torchvision)
 optuna==5.0.0                # TPE + MedianPruner, un estudio por arquitectura
-opencv-python-headless==5.0.0.93
+opencv-python==5.1.0.95

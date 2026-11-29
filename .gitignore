@@ -32,3 +32,24 @@ reports/tables/*
 !reports/tables/.gitkeep
 .venv/
 venv/
+
+# Entradas privadas y salidas locales
+/artifacts/v4/
+/data/
+/results/
+/reports/
+/.botrytis-work/
+/weights/
+/evidence-local/
+/configs/local.yaml
+/protocols/noviembre/artifacts/
+/protocols/noviembre/runs/
+/protocols/noviembre/reports/
+/protocols/noviembre/results/
+/protocols/noviembre/weights/
+.env
+.env.*
+*.pem
+*.key
+*.sqlite
+*.zip

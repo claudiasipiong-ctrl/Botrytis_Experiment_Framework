@@ -17,7 +17,7 @@ from utils.safety import read_policy
 
 H = {k: str(i) * 64 for i, k in enumerate(("code_hash", "science_hash", "dataset_hash", "split_hash",
      "inner_folds_detection", "inner_folds_classification", "classification_manifest", "fleet_hash"), 1)}
-MAP = {"PC-01": "i21315", "PC-02": "i21314", "PC-03": "i21313"}
+MAP = {"PC-01": "PC-01", "PC-02": "PC-02", "PC-03": "PC-03"}
 
 def config_at(base):
     return load_config(None, [f"paths.artifacts_dir={base / 'artifacts'}",
@@ -372,12 +372,12 @@ def test_watcher_publishes_same_day_and_records_late_deadline(fleet, tmp_path, m
     start = fixed.replace(hour=18)
     due, deadline = schedule_times(start)
     atomic_json(directory / "session.json", {"session_id": "synthetic-session", "started_at": start.isoformat(),
-        "export_at": due.isoformat(), "deadline_at": deadline.isoformat(), "machine_id": "i21315",
+        "export_at": due.isoformat(), "deadline_at": deadline.isoformat(), "machine_id": "PC-01",
         "utc_offset_minutes": -300, "hashes": H})
     (directory / "effective_config.yaml").write_text(yaml.safe_dump(src), encoding="utf-8")
     monkeypatch.setattr(launch, "now", lambda: fixed)
     monkeypatch.setattr(launch, "hashes", lambda cfg: dict(H))
-    monkeypatch.setattr(launch, "read_binding", lambda cfg: {"pc_id": "PC-01", "machine_id": "i21315"})
+    monkeypatch.setattr(launch, "read_binding", lambda cfg: {"pc_id": "PC-01", "machine_id": "PC-01"})
     monkeypatch.setattr(launch, "machine_paths", lambda mid: {"export_dir": tmp_path / "exports"})
     assert launch.watch(directory / "session.json") == expected
     status = json.loads((directory / "export_status.json").read_text())

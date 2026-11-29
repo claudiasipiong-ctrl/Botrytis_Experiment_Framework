@@ -11,13 +11,13 @@ import argparse,json,sys,socket
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'src'))
 from utils.durable import atomic_json
-MAPPING={'PC-01':'i21315','PC-02':'i21314','PC-03':'i21313'}
+MAPPING = {pc: pc for pc in ('PC-01', 'PC-02', 'PC-03')}
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--pc-id',required=True,choices=MAPPING);p.add_argument('--machine-id',required=True,choices=MAPPING.values())
     p.add_argument('--dataset-dir',required=True,type=Path);p.add_argument('--config-output',type=Path,default=ROOT/'configs/local.yaml')
     a=p.parse_args()
-    if MAPPING[a.pc_id]!=a.machine_id:p.error('Mapa acordado incompatible: PC-01=i21315, PC-02=i21314, PC-03=i21313')
+    if MAPPING[a.pc_id]!=a.machine_id:p.error('El identificador de equipo debe coincidir con el rol elegido')
     if str(a.dataset_dir).startswith(("\\\\","//")):raise ValueError("Use una copia del dataset en disco local")
     d=a.dataset_dir.resolve()
     if not (d/'images').is_dir() or not (d/'labels').is_dir():p.error('Seleccione raiz ACTIVA con images/ y labels/; no _off ni respaldos')

@@ -39,7 +39,7 @@ def terminate_tree(proc):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--config", default="configs/local.yaml")
-    p.add_argument("--machine-id", choices=("i21315", "i21314", "i21313"))
+    p.add_argument("--machine-id", choices=("PC-01", "PC-02", "PC-03"))
     p.add_argument("--bash-version", default="not supplied")
     p.add_argument("--allow-cuda-selftest", action="store_true")
     p.add_argument("--allow-training-smoke", action="store_true")

@@ -2,7 +2,7 @@ param(
     [string]$BashPath,
     [string]$PythonPath,
     [string]$Config = 'configs/local.yaml',
-    [ValidateSet('i21315','i21314','i21313')][string]$MachineId,
+    [ValidateSet('PC-01','PC-02','PC-03')][string]$MachineId,
     [switch]$AllowCudaSelftest,
     [switch]$AllowTrainingSmoke,
     [switch]$FullSuite,

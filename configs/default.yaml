@@ -52,7 +52,7 @@ paths:
 # Dataset
 # --------------------------------------------------------------------------- #
 dataset:
-  n_images_expected: 329            # control configurable; contar images/
+  n_images_expected: 324            # control configurable; contar images/
   enforce_expected_count: false      # abortar si el numero de imagenes difiere de n_images_expected
   image_extensions: [".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"]
   label_extension: ".txt"           # una anotacion YOLO por imagen, mismo stem (image_id = stem)

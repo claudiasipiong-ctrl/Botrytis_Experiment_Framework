@@ -31,7 +31,6 @@
   "tools/generate_all_figures.py",
   "tools/inspect_model_graph.py",
   "tools/make_synthetic_dataset.py",
-  "tools/make_zip.py",
   "tools/manage_weights.py",
   "tools/manual_gates.py",
   "tools/normalize_text.py",
@@ -41,6 +40,5 @@
   "tools/qa_checks.py",
   "tools/qa_training_smoke.py",
   "tools/resume_local.py",
-  "tools/smoke_test.py",
-  "tools/verify_delivery.py"
+  "tools/smoke_test.py"
 ]
