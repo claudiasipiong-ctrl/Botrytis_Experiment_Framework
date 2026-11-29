@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Botrytest · Prueba de rendimiento end-to-end</title>
+  <link rel="stylesheet" href="__ASSET_BASE__/assets/canopia.css">
+  <script src="__ASSET_BASE__/assets/medicion.js" defer></script>
+</head>
+<body>
+  <header class="masthead shell">
+    <span class="wordmark">Botrytest</span>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="title">
+      <div class="intro-inner">
+        <h1 id="title">Prueba de rendimiento end-to-end</h1>
+        <p class="lead">Evaluación del rendimiento computacional y la latencia end-to-end del modelo híbrido en un entorno móvil emulado.</p>
+        <div class="actions">
+          <button type="button" class="berry-button" id="go"><span class="calyx" aria-hidden="true"></span><span id="go-label">Iniciar medición</span></button>
+          <button type="button" class="leaf-button" id="restart" hidden><span aria-hidden="true"></span>Reiniciar desde cero</button>
+          <button type="button" class="leaf-button" id="pause" hidden><span aria-hidden="true"></span>Pausar</button>
+        </div>
+      </div>
+    </section>
+    <div class="workbench">
+      <section class="observation" aria-labelledby="observation-title">
+        <div class="section-head">
+          <h2 id="observation-title">Vista de la predicción</h2>
+          <span>Video sintético de TEST</span>
+        </div>
+        <figure class="view">
+          <canvas id="preview" hidden aria-label="Predicción del híbrido sobre una imagen sintética de TEST"></canvas>
+          <div class="view-empty" id="view-empty">
+            <span class="frame-mark" aria-hidden="true"></span>
+            <p>La imagen aparecerá con la primera predicción.</p>
+          </div>
+          <figcaption id="caption" hidden></figcaption>
+        </figure>
+      </section>
+      <section class="progress-section" aria-labelledby="progress-title">
+        <div class="section-head">
+          <h2 id="progress-title">Progreso</h2>
+          <span id="counter">—</span>
+        </div>
+        <progress id="progress" value="0" max="1" aria-label="Muestras guardadas"></progress>
+        <div class="feedback" data-state="ready" id="feedback">
+          <p class="status" id="state" role="status">Listo para empezar</p>
+          <p class="detail" id="detail" hidden></p>
+        </div>
+        <ol class="hybrids" id="hybrids" aria-label="Híbridos de la prueba">
+          <li data-hybrid="A"><span class="hybrid-letter">A</span><span class="hybrid-name">YOLO26l + ResNet50</span><span class="hybrid-state">Pendiente</span></li>
+          <li data-hybrid="B"><span class="hybrid-letter">B</span><span class="hybrid-name">YOLO26l + Swin-Tiny</span><span class="hybrid-state">Pendiente</span></li>
+          <li data-hybrid="C"><span class="hybrid-letter">C</span><span class="hybrid-name">YOLO26l + ViT-B/16</span><span class="hybrid-state">Pendiente</span></li>
+          <li data-hybrid="D"><span class="hybrid-letter">D</span><span class="hybrid-name">YOLOv8l + ViT-B/16</span><span class="hybrid-state">Pendiente</span></li>
+          <li data-hybrid="E"><span class="hybrid-letter">E</span><span class="hybrid-name">YOLOv8l + ResNet50</span><span class="hybrid-state">Pendiente</span></li>
+          <li data-hybrid="F"><span class="hybrid-letter">F</span><span class="hybrid-name">YOLOv8l + Swin-Tiny</span><span class="hybrid-state">Pendiente</span></li>
+        </ol>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

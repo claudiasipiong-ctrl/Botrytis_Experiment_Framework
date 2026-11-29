@@ -16,3 +16,5 @@ Cero pesos iniciales; no se ejecutaron entrenamientos ni test final durante esta
 - El listado local de nombres encontro 324 imagenes y 324 labels, referencia329; no sustituye la auditoria personal.
 
 Las evidencias previas conservadas en reports/, docs/historical_pre_v4/ y docs/HISTORICAL_ARTIFACTS.json son OBSOLETAS/NO VALIDADAS. Sus antiguos PASS no acreditan el nuevo protocolo.
+
+- [Evaluación complementaria de los seis híbridos](docs/HIBRIDOS_A_F.md).

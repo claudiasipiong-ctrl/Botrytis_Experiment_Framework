@@ -1,0 +1,24 @@
+{
+  "source": "Manuscrito facilitado por el usuario, secciones 4.1.1, 5.3, 6.3 y 6.3.1, tablas 5.3, 6.3 y 6.4",
+  "source_status": "reported_in_manuscript",
+  "execution": {
+    "PC-01": ["YOLOv8n", "YOLOv8l", "ResNet50"],
+    "PC-02": ["YOLO26l", "Swin-Tiny", "A (TEST)", "B (TEST)"],
+    "PC-03": ["ViT-B/16", "RT-DETR-R50 (parcial)"]
+  },
+  "test": {"images": 32, "fruits": 208, "positive_fruits": 20},
+  "validation": {"images": 65, "fruits": 449, "positive_fruits": 37},
+  "train": {"images": 227, "fruits": 1397, "positive_fruits": 168},
+  "A": {
+    "detector": "YOLO26l", "classifier": "ResNet50", "det_conf": 0.325, "cls_threshold": 0.69,
+    "positive_tp": 18, "positive_fp": 8, "positive_fn": 2,
+    "precision": 0.6923, "recall": 0.9, "f1": 0.7826, "f2": 0.8491,
+    "e_det": 0.0529, "e_clas": 0.0508, "e_flujo": 0.1010
+  },
+  "B": {
+    "detector": "YOLO26l", "classifier": "Swin-Tiny", "det_conf": 0.325, "cls_threshold": 0.85,
+    "positive_tp": 18, "positive_fp": 7, "positive_fn": 2,
+    "precision": 0.72, "recall": 0.9, "f1": 0.8, "f2": 0.8571,
+    "e_det": 0.0529, "e_clas": 0.0355, "e_flujo": 0.0865
+  }
+}
